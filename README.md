@@ -244,5 +244,5 @@ Full notices are in [packaging/THIRD_PARTY_NOTICES.txt](packaging/THIRD_PARTY_NO
 <br>
 
 <p align="center">
-  <sub>Sponsored by <a href="https://shiptiffin.app"><img src="docs/images/shiptiffin.svg" width="14" height="14" alt="" align="center"> ShipTiffin</a></sub>
+  <sub>Sponsored by <a href="https://shiptiffin.com"><img src="docs/images/shiptiffin.svg" width="14" height="14" alt="" align="center"> ShipTiffin</a></sub>
 </p>
