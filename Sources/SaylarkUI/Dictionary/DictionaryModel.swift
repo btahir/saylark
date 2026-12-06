@@ -71,7 +71,8 @@ import SaylarkCore
             problems = file.problems
             failure = nil
         } catch {
-            failure = "Couldn't read \(url.lastPathComponent): \(error.localizedDescription)"
+            NSLog("Saylark: could not read dictionary \(url.lastPathComponent): \(error)")
+            failure = "Couldn't read that file. Check it's a text file and try again."
         }
         loaded = true
     }
@@ -188,7 +189,8 @@ import SaylarkCore
             load()
             return true
         } catch {
-            failure = "Couldn't save \(url.lastPathComponent): \(error.localizedDescription)"
+            NSLog("Saylark: could not save dictionary \(url.lastPathComponent): \(error)")
+            failure = "Couldn't save your dictionary. Try again, or restart Saylark."
             return false
         }
     }

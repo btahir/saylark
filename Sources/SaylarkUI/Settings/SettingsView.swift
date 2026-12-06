@@ -227,7 +227,8 @@ public struct SettingsView: View {
             try loginItem.setEnabled(on)
             loginProblem = nil
         } catch {
-            loginProblem = "Saylark couldn't change this: \(error.localizedDescription)"
+            NSLog("Saylark: could not change launch at login: \(error)")
+            loginProblem = "Saylark couldn't change this setting. Try again, or restart Saylark."
         }
         loginStatus = loginItem.status()
     }
