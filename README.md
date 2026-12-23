@@ -132,7 +132,7 @@ What Saylark does, from the code:
 
 - **Speech stays on your Mac.** Recording, recognition and the dictionary all run locally. Your audio and text are never uploaded.
 - **The only network use is downloading the speech models**, once, from huggingface.co: [`FluidInference/parakeet-ultra-coreml`](https://huggingface.co/FluidInference/parakeet-ultra-coreml) and [`FluidInference/silero-vad-coreml`](https://huggingface.co/FluidInference/silero-vad-coreml) on first launch, and [`FluidInference/parakeet-ctc-110m-coreml`](https://huggingface.co/FluidInference/parakeet-ctc-110m-coreml) once your dictionary has terms. They are stored in `~/Library/Application Support/FluidAudio/Models`.
-- **No telemetry, analytics, accounts or crash reporting** in the app. (The website, saylark.shiptiffin.app, counts page visits with Umami, without cookies.)
+- **No telemetry, analytics, accounts or crash reporting** in the app. (The website, saylark.shiptiffin.app, counts page visits and, outside the EU, EEA and UK, sets one cookie with a random code to recognise returning visitors.)
 - **Your history stays on disk, under your control.** Takes (text and audio) are kept in `~/Library/Application Support/Saylark/` so you can replay, copy or re-transcribe them. Audio is deleted after 30 days by default; Settings offers 1 day, 14 days, 30 days or forever. You can delete any take from Home.
 - **Clipboard:** Saylark reads the clipboard only to restore your own contents after it pastes.
 - **Microphone:** used only while you dictate, unless you turn on "Keep mic ready" under Advanced, which keeps it open (and the orange mic dot on) so takes start a little faster.

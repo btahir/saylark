@@ -10,4 +10,6 @@ export default {
       output: "dist",
     },
   },
+  // Knows a returning visitor by the first-visit cookie, never set in the EU, EEA or UK. The privacy page says so.
+  services: { analytics: { attribution: { firstVisitCookie: "outside-eu" } } },
 };

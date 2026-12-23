@@ -38,7 +38,7 @@ const faqs = [
   },
   {
     q: 'Does anything I say leave my Mac?',
-    a: 'No. Speech recognition runs on your Mac, on the Neural Engine. Your audio, your text and your dictionary stay in your user folder. The app uses the network only to download its speech models from Hugging Face: about 600 MB on first launch, plus a 100 MB spelling model once your dictionary has terms. The app has no telemetry. This website counts page visits with Umami, without cookies or personal data.',
+    a: 'No. Speech recognition runs on your Mac, on the Neural Engine. Your audio, your text and your dictionary stay in your user folder. The app uses the network only to download its speech models from Hugging Face: about 600 MB on first launch, plus a 100 MB spelling model once your dictionary has terms. The app has no telemetry. This website counts page visits with Umami and our host, ShipTiffin, without personal data. Outside the EU, EEA and UK it sets one cookie with a random code for 90 days, so we can tell new visitors from returning ones. Global Privacy Control turns it off.',
   },
   {
     q: 'Does Saylark rewrite or tidy up what I say?',
@@ -625,13 +625,15 @@ saylark dict list</code></pre>
       </div>
       <p class="small">
         The Saylark app sends nothing except its one-time model downloads and has no telemetry. This website counts
-        visits with Umami: no cookies, no personal data. Speech model: Parakeet TDT 0.6B (NVIDIA), post-trained as
+        visits with Umami and ShipTiffin, and sets one first-party cookie, <code>tiffin_first_visit</code>, for 90 days
+        outside the EU, EEA and UK. It holds a random code and tells us which site first sent you and when you come
+        back. It is never shared. <a href="/_tiffin/opt-out">Opt out</a>. Speech model: Parakeet TDT 0.6B (NVIDIA), post-trained as
         Parakeet Ultra by Moondream, run with FluidAudio.
       </p>
     </footer>
 
     <script is:inline>
-      // Analytics: FAQ opens, how far people read, and copy of install text. Umami only, no cookies.
+      // Analytics: FAQ opens, how far people read, and copy of install text. Umami only.
       (function () {
         var track = function (name, data) { if (window.umami) window.umami.track(name, data); };
         document.querySelectorAll('details[data-faq]').forEach(function (d) {
