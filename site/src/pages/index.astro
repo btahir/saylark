@@ -204,6 +204,7 @@ const faqs = [
       .btn {
         display: inline-flex; align-items: center; justify-content: center; gap: 10px;
         min-height: 54px; padding: 0 28px; border-radius: 999px;
+        border: 0; font-family: inherit; cursor: pointer;
         font-size: 18px; font-weight: 650; text-decoration: none; transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
       }
       .btn-primary { background: var(--accent); color: var(--accent-ink); box-shadow: 0 8px 24px -8px color-mix(in srgb, var(--accent) 70%, transparent); }
@@ -217,6 +218,7 @@ const faqs = [
       .ghost { font-size: 16px; font-weight: 600; color: var(--ink-2); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 10px; }
       .ghost:hover { color: var(--ink); background: var(--bg-2); }
       .ghost svg { width: 18px; height: 18px; }
+      @media (max-width: 600px) { .hero-icon { width: 88px; height: 88px; margin-bottom: 14px; } .cta { margin-top: 22px; } .cta .ghost { min-height: 44px; } }
       @media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn-primary:hover { transform: none; } }
 
       .stage { margin: 48px auto 0; max-width: 1000px; }
@@ -644,7 +646,7 @@ saylark dict list</code></pre>
         const note = document.getElementById('sent');
         if (!send || !dl || !matchMedia('(pointer: coarse)').matches) return;
         send.hidden = false;
-        dl.classList.remove('btn-primary');
+        dl.className = 'ghost';
         send.addEventListener('click', async () => {
           const data = { title: 'Saylark', url: location.origin + '/' };
           try { await navigator.share(data); return; } catch (e) { if (e && e.name === 'AbortError') return; }
